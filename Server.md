@@ -1,10 +1,12 @@
 # endpoints
-all api endpoints will be under **/api**
 
+## static
 * GET /
  * get index.html static file
 
-## /api
+## api
+all api endpoints will be under **/api**
+
 ### /api/locations
 * GET /api/locations
  * return an array of all geolocations in format (...)
