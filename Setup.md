@@ -1,5 +1,4 @@
 # Install
-Run 
-    npm install webpack -g
+Run `npm install webpack -g`
 
 # Usage
