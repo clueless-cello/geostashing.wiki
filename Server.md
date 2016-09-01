@@ -7,11 +7,11 @@
 ## api
 all api endpoints will be under **/api**
 
-### /api/locations
-* GET /api/locations
+### /api/geolocations
+* GET /api/geolocations
  * return an array of all geolocations in format:  
    `[{ name: <STRING>, lng: <NUMBER>, lat: <NUMBER> }, ...]`
-* POST /api/locations
+* POST /api/geolocations
  * save a single geolocation in format:  
    `{ name: <STRING>, lng: <NUMBER>, lat: <NUMBER> }`
  * on success return an empty response with status 200
