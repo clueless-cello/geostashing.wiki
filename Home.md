@@ -22,8 +22,10 @@ Welcome to the geostashing wiki!
     - Let sellers add and select categories for their store.
 6. Commerce
     - Create review algorithm to ensure players act in good faith.
-    - Allow gifters to monetize.
-    - Set price ranges for categories and sellers to facilitate easy transactions.
+    - Allow gifters to monetize.  
+    - Set price ranges for categories and sellers (to facilitate easy transactions).  
+  
+  
 ---
 ###Overarching goals:
     -User Google Maps API for locations
