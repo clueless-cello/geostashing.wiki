@@ -10,10 +10,10 @@ all api endpoints will be under **/api**
 ### /api/locations
 * GET /api/locations
  * return an array of all locations in format:  
-   `[{ name: <STRING>, lng: <NUMBER>, lat: <NUMBER> }, ...]`
+   `[{ name: <STRING>, lng: <STRING>, lat: <STRING> }, ...]`
 * POST /api/locations
  * save a single location in format:  
-   `{ name: <STRING>, lng: <NUMBER>, lat: <NUMBER> }`
+   `{ name: <STRING>, lng: <STRING>, lat: <STRING> }`
  * on success return an empty response with status 200
  * on fail return message with status 400 if invalid data, 500 if server error
 
