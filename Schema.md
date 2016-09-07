@@ -6,15 +6,15 @@
 
 ### user
 
- * name
- * password
+ * STRING name
+ * STRING hash
 
 ### tag
 ### location
 
- * lng
- * lat
- * name
+ * DECIMAL lng
+ * DECIMAL lat
+ * STRING name
 
 ### review
 ### transaction
