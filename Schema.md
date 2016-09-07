@@ -5,12 +5,16 @@
 [Created With WWW SQL Designer](http://ondras.zarovi.cz/sql/demo/)
 
 ### user
+
  * name
  * password
+
 ### tag
 ### location
+
  * lng
  * lat
  * name
+
 ### review
 ### transaction
