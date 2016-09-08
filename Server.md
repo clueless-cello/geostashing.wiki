@@ -17,6 +17,16 @@ all api endpoints will be under **/api**
  * on success return an empty response with status 200
  * on fail return message with status 400 if invalid data, 500 if server error
 
+### /api/products
+* GET /api/products
+ * return an array of all prodcuts in format:  
+   `[{ ? }, ...]`
+* POST /api/products
+ * save a single product in format:  
+   `{ ? }`
+ * on success return the created product with status 200
+ * on fail return message with status 400 if invalid data, 500 if server error
+
 ### /api/users
 * GET /api/users
  * ?
