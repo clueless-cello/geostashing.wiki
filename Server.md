@@ -23,7 +23,14 @@ all api endpoints will be under **/api**
    `[{ ? }, ...]`
 * POST /api/products
  * save a single product in format:  
-   `{ ? }`
+   `{  
+name: <STRING>,  
+description: <STRING>,  
+price: <NUMBER>,  
+locationId: <STRING_ID>,  
+sellerId: <STRING_ID>,  
+imageId: <STRING_ID>  
+}`
  * on success return the created product with status 200
  * on fail return message with status 400 if invalid data, 500 if server error
 
