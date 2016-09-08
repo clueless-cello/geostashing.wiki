@@ -20,7 +20,8 @@
  * FOREIGN_KEY location
  * FOREIGN_KEY seller
  * STRING name
- * FOREIGN_KEY image (if we have time)
+ * FOREIGN_KEY image
+ * DECIMAL price
 
 ### image (if we have time)
  * STRING url
