@@ -9,12 +9,23 @@
  * STRING name
  * STRING hash
 
-### tag
 ### location
 
  * DECIMAL lng
  * DECIMAL lat
  * STRING name
 
+### product
+
+ * FOREIGN_KEY location
+ * FOREIGN_KEY seller
+ * STRING name
+ * FOREIGN_KEY image (if we have time)
+
+### image (if we have time)
+ * STRING url
+
+(someone should fill the rest of these in)
+### tag
 ### review
 ### transaction
