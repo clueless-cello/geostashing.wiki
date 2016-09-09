@@ -23,8 +23,7 @@ all api endpoints will be under **/api**
 name: <STRING>,  
 description: <STRING>,  
 price: <NUMBER>,  
-locationId: <STRING_ID>,  
-sellerId: <STRING_ID>,  
+locationId: <STRING_ID> || { lng: <NUMBER>, lat: <NUMBER> },
 imageId: <STRING_ID>  
 }`
  * on success return the created product with status 200
